@@ -1,0 +1,7 @@
+import random
+list1 = ["rock", "paper ", "scissors"]
+def round():
+    game = random.choice(list1)
+    print()
+    
+round()

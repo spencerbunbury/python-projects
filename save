@@ -1,0 +1,15 @@
+# username = input("enter a uesername: ")
+# password = input("enter a password: ")
+# name = input("enter your name: ")
+
+# a = "hello {},your username is {},and your password is {}".format(name,username,password)
+# print(a)
+
+
+import random
+
+hours = random.randint(1,24)
+list1 = ["math"," english"," PE", "science"," history"]
+subject = random.choice(list1)
+study = "you are studing {}, for {} hours".format(subject,hours)
+print(study)
